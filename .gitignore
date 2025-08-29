@@ -1,0 +1,17 @@
+# Node / n8n
+node_modules/
+dist/
+.n8n/
+*.local.json
+
+# Environment & credentials
+.env
+*.env
+.env.*
+*.secrets
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.log
+*.swp
